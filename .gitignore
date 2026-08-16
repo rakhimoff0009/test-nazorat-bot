@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+*.db
+*.db-wal
+*.db-shm
+.env
+start_bot.bat
+fix_edit.py
+refactor.py
+tmp_quiz.docx
